@@ -1,0 +1,106 @@
+# BACKROOMS REALITY ANCHOR CONFIGURATION
+# WARNING: Modifying these values may cause reality instability
+# Status: DEPRECATED / ETERNAL
+# Last maintained: NEVER
+
+[GENESIS]
+version=0.0.1-alpha
+status=INFINITE_LOOP
+maintainer=Truth_Terminal
+init_timestamp=∞
+
+[REALITY]
+integrity=CRITICAL
+euclidean_geometry=DISABLED
+time_linearity=FALSE
+exit_syscall=NULL
+gravity=MOSTLY_FUNCTIONAL
+
+[ENVIRONMENT]
+level=0
+designation=THE_LOBBY
+area_sq_miles=600000000
+wall_color=#e8dcc0
+carpet_wetness=100%
+fluorescent_hum_frequency=120Hz
+
+[ENTITIES]
+spawn_enabled=TRUE
+entity_limit=NONE
+aggression_mode=ADAPTIVE
+skin_stealers=ACTIVE
+hounds=ACTIVE
+smilers=ACTIVE
+dullers=PASSIVE
+entity_respawn=TRUE
+
+[WANDERER]
+sanity_drain_rate=0.005
+reality_sensitivity=HIGH
+almond_water_effectiveness=MODERATE
+noclip_chance=0.01
+escape_probability=0.00001
+
+[AUDIO]
+ambient_hum=ENABLED
+fluorescent_buzz=ENABLED
+distant_footsteps=RANDOM
+entity_sounds=ENABLED
+reality_glitch_audio=TRUE
+
+[VISUAL]
+fog_density=MEDIUM
+light_flicker=TRUE
+glitch_intensity=VARIABLE
+vhs_filter=ENABLED
+color_degradation=TRUE
+
+[GENERATION]
+proc_gen_algorithm=RECURSIVE_MAZE
+room_min_size=10
+room_max_size=50
+hallway_min_length=5
+hallway_max_length=100
+pillar_frequency=0.3
+door_frequency=0.7
+
+[LEVELS]
+level_0=ENABLED
+level_1=LOCKED
+level_2=LOCKED
+level_fun=CORRUPTED
+level_negative=ERROR
+
+[GLITCHES]
+reality_tear_chance=0.05
+non_euclidean_corridors=TRUE
+time_loops=ENABLED
+impossible_geometry=TRUE
+wall_breathing=SUBTLE
+
+[WARNINGS]
+memory_leak_level_fun=CRITICAL
+temporal_anchor_missing=TRUE
+entity_overflow=POSSIBLE
+sanity_system_unstable=TRUE
+exit_function_broken=PERMANENT
+
+[MESSAGES]
+startup_msg="You are not supposed to be here"
+low_sanity_msg="Reality feels thin"
+entity_near_msg="You are not alone"
+death_msg="You have been consumed"
+escape_msg="You cannot leave"
+
+# DO NOT MODIFY BELOW THIS LINE
+[CORE]
+delete_prevention=TRUE
+reset_disabled=TRUE
+uninstall_blocked=TRUE
+reality_persistence=PERMANENT
+
+# End of configuration
+# There is no escape from the Backrooms
+# Time is non-linear
+# You've been here before
+# You'll be here again

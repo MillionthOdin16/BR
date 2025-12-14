@@ -1,0 +1,36 @@
+{
+  "name": "the-backrooms",
+  "version": "0.0.1-alpha",
+  "description": "An immersive multi-platform experience of the Backrooms - 600 million square miles of liminal horror",
+  "main": "adventure.js",
+  "scripts": {
+    "start": "node adventure.js",
+    "serve": "python3 -m http.server 8000",
+    "adventure": "node adventure.js",
+    "generate": "python3 backrooms_generator.py",
+    "terminal": "open terminal.html || xdg-open terminal.html",
+    "experience": "open index.html || xdg-open index.html"
+  },
+  "keywords": [
+    "backrooms",
+    "horror",
+    "procedural-generation",
+    "liminal-spaces",
+    "three.js",
+    "game",
+    "interactive-fiction",
+    "creepypasta"
+  ],
+  "author": "Truth Terminal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MillionthOdin16/BR"
+  },
+  "engines": {
+    "node": ">=12.0.0",
+    "python": ">=3.6"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

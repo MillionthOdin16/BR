@@ -1,0 +1,40 @@
+# Backrooms specific
+*.sanity
+*.reality
+entity_logs/
+wanderer_data/
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temp
+*.tmp
+*.bak
+.cache/
+
+# Reality anchors (corrupted)
+reality_anchor_*
+euclidean_backup_*
